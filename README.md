@@ -1,7 +1,7 @@
 # CielStay MCP server
 
 **CielStay** is a free search index of vacation rentals and longer-stay homes from independent hosts and property
-managers: more than 100,000 homes in over 100 countries and territories, each with every place it can be booked, including the
+managers: more than 140,000 homes in over 120 countries and territories, each with every place it can be booked, including the
 host's own booking site. CielStay takes no bookings, no payments and no commissions; it sends the guest to the host.
 
 This repository describes CielStay's public MCP server, so AI assistants can search CielStay directly. The server is

@@ -61,8 +61,6 @@ Any other MCP client that supports Streamable HTTP can use the same URL.
 | `find_direct_booking` | Looks up a named home, or a link to it on another booking site, and lists every way to book it, including the host's own site. |
 | `contact_host` | Sends the traveller's first message to the host (questions, dates, a monthly stay). Free. |
 | `book_stay` | At a home whose host offers "Book now": holds the dates for 30 minutes until the traveller confirms by email; payment is between the traveller and the host. |
-| `search_flights` | Finds flights for a trip described in plain words ("SLC to Kona in February"): recent cached fares or labelled estimates, never quotes, with a Google Flights link for live prices, labelled affiliate links (CielStay may earn a commission), and homes at the destination for those dates. |
-| `best_time_to_go` | For one home, the cheapest windows to stay and, from the traveller's home airport, to fly there. |
 | `health_check` | Confirms the server and CielStay's API are up. |
 
 `contact_host` and `book_stay` are the two tools that act. Both act only when you ask. `save_shortlist` creates a
